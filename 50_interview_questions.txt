@@ -1,0 +1,74 @@
+Hashing & Arrays (10)
+
+Q1: Two Sum — given an array and target, return indices of two numbers summing to target.
+Q2: First Unique Character — find the first non-repeating character in a string.
+Q3: Intersection of Two Arrays II — return common elements with counts.
+Q4: Top K Frequent Elements — return k most frequent elements.
+Q5: Longest Consecutive Sequence — find length of longest consecutive integer sequence.
+Q6: Find All Duplicates in an Array — detect duplicates under O(n) time and O(1) extra space constraints.
+Q7: Majority Element — find element appearing > n/2 times (Boyer–Moore).
+Q8: Maximum Occurrence — find element with maximum frequency and its count.
+Q9: Missing Number — given 0..n with one missing, find the missing value.
+Q10: Product of Array Except Self — compute products without using division.
+->  Array Inversion problem
+
+Two-Pointer & Sliding Window (6)
+
+Q11: Longest Substring Without Repeating Characters — length of longest unique-char substring.
+Q12: Container With Most Water — maximize area between two lines.
+Q13: 3Sum — find unique triplets summing to zero.
+Q14: Minimum Size Subarray Sum — smallest subarray length with sum ≥ target.
+Q15: Remove Duplicates from Sorted Array (in-place) — compact array and return new length.
+Q16: Move Zeroes — move zeros to the end while preserving order.
+
+Sorting / Binary Search / Heaps (5)
+
+Q17: Merge Intervals — merge overlapping intervals after sorting.
+Q18: Merge k Sorted Lists — merge multiple sorted lists efficiently (heap).
+Q19: Search a 2D Matrix — search in sorted matrix using binary search.
+Q20: Top-k with Heap — implement median-of-stream or k-largest via heap.
+Q21: Longest Increasing Subsequence — O(n log n) solution using patience sorting.
+
+Linked Lists (4)
+
+Q22: Reverse Linked List — iterative and recursive reversal.
+Q23: Merge Two Sorted Lists — merge in-place.
+Q24: Find Middle of Linked List / Detect Cycle — fast/slow pointers and cycle detection.
+Q25: Remove Nth Node From End — single-pass two-pointer removal.
+
+Stacks, Queues & Design Classes (5)
+
+Q26: Valid Parentheses — check well-formedness using a stack.
+Q27: Min Stack — design a stack supporting getMin in O(1).
+Q28: Implement Queue using Stacks — FIFO via two LIFO structures.
+Q29: LRU Cache — design with O(1) get/put (doubly-linked list + hashmap).
+Q30: Design Browser History — support visit, back, forward operations.
+
+Trees & Binary Trees (7)
+
+Q31: Binary Tree Level Order Traversal — BFS by levels.
+Q32: Validate Binary Search Tree — verify BST constraints recursively.
+Q33: Invert Binary Tree — mirror a tree structure.
+Q34: Lowest Common Ancestor (binary tree) — find LCA of two nodes.
+Q35: Serialize and Deserialize Binary Tree — convert to/from string.
+Q36: Path Sum II — find all root-to-leaf paths summing to target.
+Q37: Construct Binary Tree from Preorder and Inorder Traversal.
+
+Graphs & Grid Problems (6)
+
+Q38: Number of Islands — count connected components via DFS/BFS.
+Q39: Course Schedule (Topological Sort) — detect cycle in directed graph.
+Q40: Clone Graph — deep copy an undirected graph.
+Q41: Word Search — backtracking search for a word in 2D grid.
+Q42: Rotting Oranges — BFS multi-source propagation over steps.
+Q43: Shortest Path in a Binary Matrix — shortest path using BFS (8-direction).
+
+Recursion, Dynamic Programming & Backtracking (7)
+
+Q44: Climbing Stairs — fibonacci-style DP optimized to O(1) space.
+Q45: Coin Change — minimum coins to make amount (1D DP).
+Q46: Longest Common Subsequence — classic DP on two strings.
+Q47: Word Break — determine if string can be segmented into dictionary words.
+Q48: Generate Parentheses — return all well-formed combinations for n pairs.
+Q49: Decode Ways — count ways to decode digit string into letters.
+Q50: Permutations / Subsets — generate all permutations and power set (backtracking).
