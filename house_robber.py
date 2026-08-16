@@ -25,6 +25,9 @@ test1 = [1, 2, 3, 1]
 print("Input:", test1)
 print("Maximum amount that can be robbed:", rob(test1))
 
+test2 = [1, 2, 2, 1]
+print("Input:", test2)
+print("Maximum amount that can be robbed:", rob(test2))
 
 # house robber II
 
